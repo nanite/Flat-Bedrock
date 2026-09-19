@@ -6,7 +6,6 @@
     "client": [
     ],
     "mixins": [
-        "FlatBedrockMixin"
     ],
     "injectors": {
         "defaultRequire": 1

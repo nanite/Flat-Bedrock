@@ -20,5 +20,5 @@ dependencies {
 
     compileOnly group: 'org.spongepowered', name: 'mixin', version: '0.8.5'
 
-    compileOnly "curse.maven:biomes-o-plenty-220318:7352931"
+//    compileOnly "curse.maven:biomes-o-plenty-220318:7352931"
 }
